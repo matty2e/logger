@@ -239,7 +239,8 @@ def collect_log_files(journal_dir):
 
 def migrate_to_new_structure(master_folder):
     """
-    One-time migration from the old flat structure to the current organised layout.
+    One-time migration from the old flat structure to the current organized
+    layout.
     Moves:
       - _activity_log.txt  :  master root  →  _logs/
       - _archive/          :  master root  →  _logs/_activity_archive/  (rename included)
